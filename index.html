@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1 id="title">Survey Form</h1>
+    <p id="description">I hope you liked my projects and my skills. In future, there will be more additions. Stay Tuned!</p>
+    <form id="survey-form" action="https://register-demo.freecodecamp.org" method="post">
+      <fieldset>
+        <legend>About Yourself</legend>
+        <label id="name-label" for="name">Name</label>
+        <input id="name" name="name" type="text" required placeholder="John Doe">
+        <br>
+        <label id="email-label" for="email">Email</label>
+        <input id="email" name="email" type="email" required placeholder="example@email.com">
+        <br>
+        <label id="number-label" for="number">Age (optional)</label>
+        <input id="number" name="age" type="number" min="3" max="70" placeholder="Age">
+      </fieldset>
+
+      <fieldset>
+        <legend>Which option best describes your intention of visit?</legend>
+        <label for="dropdown">Intention</label>
+        <select id="dropdown" name="intention">
+          <option value="" disabled selected>Select an option</option>
+          <option value="recruit">Recruitment</option>
+          <option value="interest">Interest</option>
+          <option value="ideas">Getting Ideas</option>
+          <option value="collaboration">Looking for Collaboration</option>
+          <option value="learning">Learning from Projects</option>
+        </select>
+      </fieldset>
+
+      <fieldset id="recommend-answer">
+        <legend>Would you recommend me to a recruiter?</legend>
+        <label><input type="radio" name="recommend" value="yes"> Yes</label>
+        <label><input type="radio" name="recommend" value="no"> No</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>What features did you like?</legend>
+        <label><input type="checkbox" name="features" value="design"> Designs</label>
+        <label><input type="checkbox" name="features" value="work"> Hard Work</label>
+        <label><input type="checkbox" name="features" value="code-quality"> Code Quality</label>
+        <label><input type="checkbox" name="features" value="documentation"> Documentation</label>
+        <label><input type="checkbox" name="features" value="ui-ux"> UI/UX</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Any feedback?</legend>
+        <textarea id="comments" name="comments" placeholder="Enter feedback..."></textarea>
+      </fieldset>
+
+      <button id="submit" type="submit">Submit</button>
+    </form>
+  </body>
+</html>
